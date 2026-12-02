@@ -1,0 +1,11 @@
+{
+  "skillOverrides": {
+    "skill-reviewer": "on",
+    "llms-txt": "on",
+    "webmcp": "on",
+    "project-skill-trim": "off"
+  },
+  "enabledPlugins": {
+    "npt@natural-parallel-test": true
+  }
+}
