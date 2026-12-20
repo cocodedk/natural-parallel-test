@@ -10,7 +10,7 @@
   },
   "homepage": "https://natural-parallel.cocode.dk/",
   "repository": "https://github.com/cocodedk/natural-parallel-test",
-  "license": "Apache-2.0",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": [
     "planning",
     "systems-thinking",
