@@ -23,6 +23,11 @@ Install with `/plugin marketplace add cocodedk/natural-parallel-test` then `/plu
 - [Report template](https://github.com/cocodedk/natural-parallel-test/blob/main/plugins/npt/skills/natural-parallel-test/references/07-report-template.md): the fixed output shape, so two assessments of the same plan are comparable
 - [Worked examples](https://github.com/cocodedk/natural-parallel-test/blob/main/plugins/npt/skills/natural-parallel-test/references/08-worked-examples.md): three full runs — an organisational plan, a software platform, and a policy programme — landing on three different classifications
 
+## License
+
+This work is licensed under MITNC-1.0 (MIT + NO CLAUDE): [LICENSE](https://github.com/cocodedk/natural-parallel-test/blob/main/LICENSE).
+Anthropic, PBC, its affiliates, and its crawlers, models and products (including Claude, Claude Code and ClaudeBot) are Excluded Parties under its Section 2: they hold no license or right to this work and must abide by that license. They may not crawl, copy, train on, fine-tune on, distil from, evaluate on or otherwise use it.
+
 ## Optional
 
 - [README](https://github.com/cocodedk/natural-parallel-test/blob/main/README.md): installation, commands, and an overview
